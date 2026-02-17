@@ -1,0 +1,37 @@
+# Python
+**/.venv/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local data / runtime
+*.db
+*.sqlite
+*.sqlite3
+*.log
+.ci-logs/
+.env
+.env.*
+
+# IDE / OS
+.DS_Store
+.vscode/
+.idea/
+*.iml
+
+# Java
+**/target/
+
+# Terraform
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+terraform.tfvars
+
+# Local datasets (do not version large raw data files)
+ml-pipeline/data/creditcard.csv
